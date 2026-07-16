@@ -6,5 +6,3 @@ edition = "2021"
 [lib]
 name = "commons_csv"
 path = "src/lib.rs"
-
-[dependencies]
