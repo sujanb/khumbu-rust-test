@@ -1,0 +1,1 @@
+VPC egress test: 2026-08-18T17:16:04Z from subnet in private VPC (no public IP)
